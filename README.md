@@ -1,6 +1,8 @@
 # vitalymatsevich.com
 
-Personal portfolio for Vitaly Matsevich, covering e-commerce creative direction, operations, Shopify, Etsy, and practical AI workflows.
+Personal site for Vitaly Matsevich: video ads and comedy series for brands, in English and Hebrew.
+
+Since 16.12.2026 the four pages (`index.html`, `experience.html` and both under `he/`) load only `portfolio.css`, `studio.css`, `fonts.css`, `studio.js` and `media/`. The notes below about `styles.css`, `app.js` and the image ladders in `assets/` describe the previous version. Those files stay in the repo, but no page uses them now, except `assets/og-card.jpg` and `assets/og-card-he.jpg`.
 
 Plain static files, no build step. Hosted on GitHub Pages from `main` at the repository root, with the custom domain set by the `CNAME` file. Pushing to `main` deploys in about a minute.
 
