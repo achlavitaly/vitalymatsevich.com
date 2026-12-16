@@ -88,3 +88,15 @@ dialog form button{display:grid;place-items:center;width:34px;height:34px}
 [dir=rtl] .snapshot-block h3{font-family:var(--font-display)}
 [dir=rtl] .snapshot-block h3 bdi{text-align:right}
 .cv .actions a{display:inline-flex;align-items:center;min-height:44px}
+/* five Hebrew ads in one row, and the "what you get" list */
+.extra-films.shop-ads{display:block}
+.shop-ads .reels{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:var(--space-heading-content)}
+.included h3::before{content:none}
+.included.creative-system{border-top:0;margin-top:0;padding-top:var(--space-section-compact)}
+.included .how{margin-top:0}
+.included>div:last-child{border-top:0}
+.included>div:last-child>div{border:0;border-top:1px solid var(--line);padding:24px 26px 24px 0}
+[dir=rtl] .included>div:last-child>div{padding:24px 0 24px 26px}
+@media(max-width:860px){.shop-ads .reels{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline-end:-14px;padding-bottom:8px}.shop-ads .reel{flex:0 0 30%;scroll-snap-align:start}.included>div:last-child>div,[dir=rtl] .included>div:last-child>div{padding:16px 0}.included h3{margin-bottom:6px}}
+@media(max-width:560px){.shop-ads .reel{flex-basis:58%}}
+.included .kicker{display:block;border:0;margin-top:0}
